@@ -1,1 +1,17 @@
-### cool description here
+## Kalman filter settings
+
+There are several settings for KalmanFilter. All of them stored in LocationServiceSettings class. 
+
+- Acceleration deviation - this value controls process noise covariance matrix. In other words it's "trust level" of accelerometer data. Low value means that accelerometer data is more preferable. 
+- Gps min time	- minimum time interval between location updates, in milliseconds
+- Gps min distance - minimum distance between location updates, in meters
+- Sensor frequency in Herz - the rate sensor events are delivered at
+- GeoHash precision - length of geohash string (and precision)
+- GeoHash min point - count of points with same geohash. GPS point becomes valid only when count greater then this value. 
+- Log to file - do we need to use XLog and file logging. Default value is true for now. 
+
+## Visualizer
+
+It's very simple qt-application for track visualization. It uses log files collected by android application (by library). Before using log file should be prepared with prepare.sh script. That script is really simple too. 
+
+Everything is hardcoded there. So if you want to play with it you need 2 files : mainwindow.cpp and SensorController.cpp . You can generate noise for logged track and see what happens if you change some coefficients.  
