@@ -1,4 +1,21 @@
-## Kalman filter settings
+### KalmanLocationService
+
+This is main class. It implements data collecting and processing. You need to make several preparation steps for using it : 
+1. Add to application manifest this : 
+
+```
+<service
+            android:name="com.example.gpsacckalmanfusion.Lib.Services.KalmanLocationService"
+            android:enabled="true"
+            android:exported="false"
+            android:stopWithTask="false" />
+```
+2. Create some class and implement LocationServiceInterface and optionally LocationServiceStatusInterface . 
+3. Register this class with ServicesHelper.addLocationServiceInterface(this) (do it in constructor for example)
+4. Handle locationChanged callback. There is Kalman filtered location WITHOUT geohash filtering. Example of geohash filtering is in KalmanDistanceLogger class
+
+
+### Kalman filter settings
 
 There are several settings for KalmanFilter. All of them stored in LocationServiceSettings class. 
 
@@ -10,7 +27,7 @@ There are several settings for KalmanFilter. All of them stored in LocationServi
 - GeoHash min point - count of points with same geohash. GPS point becomes valid only when count greater then this value. 
 - Log to file - do we need to use XLog and file logging. Default value is true for now. 
 
-## Visualizer
+### Visualizer
 
 It's very simple qt-application for track visualization. It uses log files collected by android application (by library). Before using log file should be prepared with prepare.sh script. That script is really simple too. 
 
