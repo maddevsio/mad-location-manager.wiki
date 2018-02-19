@@ -12,7 +12,8 @@ This is main class. It implements data collecting and processing. You need to ma
 ```
 2. Create some class and implement LocationServiceInterface and optionally LocationServiceStatusInterface . 
 3. Register this class with ServicesHelper.addLocationServiceInterface(this) (do it in constructor for example)
-4. Handle locationChanged callback. There is Kalman filtered location WITHOUT geohash filtering. Example of geohash filtering is in KalmanDistanceLogger class
+4. Handle locationChanged callback. There is Kalman filtered location WITHOUT geohash filtering. Example of geohash filtering is in KalmanDistanceLogger class.
+5. Init location service settings object (or use standard one) and pass it to reset() function.
 
 
 ### Kalman filter settings
