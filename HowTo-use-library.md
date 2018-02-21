@@ -17,7 +17,7 @@ allprojects {
 
 ```
 dependencies {
-        compile 'com.github.maddevsio:mad-location-manager:0.1.0'
+        compile 'com.github.maddevsio:mad-location-manager:0.1.1'
 }
 ```
 
