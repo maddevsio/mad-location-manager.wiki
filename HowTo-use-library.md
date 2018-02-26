@@ -69,7 +69,7 @@ This is main class. It implements data collecting and processing. You need to ma
 
 ### Kalman filter settings
 
-There are several settings for KalmanFilter. All of them stored in LocationServiceSettings class. 
+There are several settings for KalmanFilter. All of them stored in KalmanLocationService.Settings class. 
 
 - Acceleration deviation - this value controls process noise covariance matrix. In other words it's "trust level" of accelerometer data. Low value means that accelerometer data is more preferable. 
 - Gps min time	- minimum time interval between location updates, in milliseconds
@@ -77,7 +77,7 @@ There are several settings for KalmanFilter. All of them stored in LocationServi
 - Sensor frequency in Herz - the rate sensor events are delivered at
 - GeoHash precision - length of geohash string (and precision)
 - GeoHash min point - count of points with same geohash. GPS point becomes valid only when count greater then this value. 
-- Log to file - do we need to use XLog and file logging. Default value is true for now. 
+- Logger - if you need to log something to file just implement ILogger interface and initialize settings with that object.
 
 ### Visualizer
 
