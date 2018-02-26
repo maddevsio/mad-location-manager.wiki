@@ -17,7 +17,7 @@ allprojects {
 
 ```
 dependencies {
-        compile 'com.github.maddevsio:mad-location-manager:0.1.1'
+        compile 'com.github.maddevsio:mad-location-manager:0.1.2'
 }
 ```
 
@@ -41,7 +41,7 @@ dependencies {
 <dependency>
     <groupId>com.github.maddevsio</groupId>
     <artifactId>mad-location-manager</artifactId>
-    <version>0.1.0</version>
+    <version>0.1.2</version>
 </dependency>
 ```
 
