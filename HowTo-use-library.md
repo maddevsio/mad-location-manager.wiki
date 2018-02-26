@@ -45,7 +45,9 @@ dependencies {
 </dependency>
 ```
 
+
 ## What's inside
+There is example application in current repository called "Sensor Data Collector" . 
 
 ### KalmanLocationService
 
