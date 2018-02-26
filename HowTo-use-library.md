@@ -77,7 +77,9 @@ There are several settings for KalmanFilter. All of them stored in KalmanLocatio
 - Sensor frequency in Herz - the rate sensor events are delivered at
 - GeoHash precision - length of geohash string (and precision)
 - GeoHash min point - count of points with same geohash. GPS point becomes valid only when count greater then this value. 
-- Logger - if you need to log something to file just implement ILogger interface and initialize settings with that object.
+- Logger - if you need to log something to file just implement ILogger interface and initialize settings with that object. 
+
+There is an example in MainActivity class how to use logger and settings.
 
 ### Visualizer
 
