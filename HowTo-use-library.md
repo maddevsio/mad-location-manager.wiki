@@ -81,6 +81,12 @@ There are several settings for KalmanFilter. All of them stored in KalmanLocatio
 
 There is an example in MainActivity class how to use logger and settings.
 
+### GeoHashRTFilter
+
+There are 2 ways of using GeoHash real-time filter : 
+* It could be used as part of KalmanLocationService. It will work inside that thread and will be used by service. 
+* It could be used as external component and filter any kind of Location objects. 
+
 ### Visualizer
 
 It's very simple qt-application for track visualization. It uses log files collected by android application (by library). Before using log file should be prepared with prepare.sh script. That script is really simple too. 
