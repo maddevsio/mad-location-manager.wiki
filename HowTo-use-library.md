@@ -92,3 +92,5 @@ There are 2 ways of using GeoHash real-time filter :
 It's very simple qt-application for track visualization. It uses log files collected by android application (by library). Before using log file should be prepared with prepare.sh script. That script is really simple too. 
 
 Everything is hardcoded there. So if you want to play with it you need 2 files : mainwindow.cpp and SensorController.cpp . You can generate noise for logged track and see what happens if you change some coefficients.  
+See method FilterInputFile in SensorController.cpp . There is 2 flags : usePredicted and noise. 
+See method initMap in mainwindow.cpp. There are settings for geohash realtime filter. 
