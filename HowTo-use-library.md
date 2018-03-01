@@ -83,8 +83,10 @@ There is an example in MainActivity class how to use logger and settings.
 ### GeoHashRTFilter
 
 There are 2 ways of using GeoHash real-time filter : 
-* It could be used as part of KalmanLocationService. It will work inside that thread and will be used by service. 
-* It could be used as external component and filter any kind of Location objects. 
+* It could be used as part of KalmanLocationService. It will work inside that thread and will be used by service. But then you need to use start(), stop() and reset() methods. 
+* It could be used as external component and filter Location objects from any source (not only from KalmanLocationService). You need to reset it before using and then use method filter() .
+
+It will calculate distance in 2 ways : Vincenty and haversine formula . Both of them show good results so maybe we will add some flag for choose. 
 
 ### Visualizer
 
