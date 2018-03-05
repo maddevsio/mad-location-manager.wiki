@@ -66,6 +66,9 @@ This is main class. It implements data collecting and processing. You need to ma
 4. Handle locationChanged callback. There is Kalman filtered location WITHOUT geohash filtering. Example of geohash filtering is in MainActivity class.
 5. Init location service settings object (or use standard one) and pass it to reset() function.
 
+#### Important things!
+It's recommended to use start(), stop() and reset() methods. Stop service when your application doesn't use locations data. That need to be done for decrease battery consumption. 
+
 ### Kalman filter settings
 
 There are several settings for KalmanFilter. All of them stored in KalmanLocationService.Settings class. 
