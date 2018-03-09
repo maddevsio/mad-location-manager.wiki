@@ -67,7 +67,7 @@ This is main class. It implements data collecting and processing. You need to ma
 5. Init location service settings object (or use standard one) and pass it to reset() function.
 
 #### Important things!
-It's very important to use start(), stop() and reset() methods, because this service has internal state. Use start() method at the beginning of new route. Stop service when your application doesn't use locations data. That need to be done for decrease battery consumption. 
+It's recommended to use start(), stop() and reset() methods, because this service has internal state. Use start() method at the beginning of new route. Stop service when your application doesn't use locations data. That need to be done for decrease battery consumption. 
 
 ### Kalman filter settings
 
