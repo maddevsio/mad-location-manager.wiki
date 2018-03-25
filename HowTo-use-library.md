@@ -56,7 +56,7 @@ This is main class. It implements data collecting and processing. You need to ma
 
 ```
 <service
-            android:name="com.example.gpsacckalmanfusion.Lib.Services.KalmanLocationService"
+            android:name="mad.location.manager.lib.Services.KalmanLocationService"
             android:enabled="true"
             android:exported="false"
             android:stopWithTask="false" />
